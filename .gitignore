@@ -1,0 +1,25 @@
+# JMeter Result Files
+*.jtl
+*.log
+
+# HTML Reports
+Reports/
+Results/
+
+# Temporary Files
+*.tmp
+
+# IntelliJ
+.idea/
+
+# VS Code
+.vscode/
+
+# Eclipse
+.settings/
+
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
